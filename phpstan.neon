@@ -1,0 +1,8 @@
+parameters:
+    level: max
+    paths:
+        - src
+        - tests
+    excludePaths:
+        # An enum PHP refuses to load, on purpose: OptionsTest loads it in a process of its own.
+        - tests/Unloadable

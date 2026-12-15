@@ -1,0 +1,54 @@
+{
+    "name": "ismailnakkar/laravel-enum-options",
+    "description": "A backed enum's cases as value => label() for a <select>, with label() required when the enum loads.",
+    "keywords": [
+        "laravel",
+        "enum",
+        "select",
+        "options",
+        "label"
+    ],
+    "homepage": "https://github.com/ismailnakkar/laravel-enum-options",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Ismail Nakkar",
+            "email": "juge.steam@gmail.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ismailnakkar/laravel-enum-options/issues"
+    },
+    "require": {
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.5.8 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "EnumOptions\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "EnumOptions\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "lint": "vendor/bin/pint",
+        "analyse": "vendor/bin/phpstan analyse",
+        "check": [
+            "@lint --test",
+            "@analyse",
+            "@test"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
